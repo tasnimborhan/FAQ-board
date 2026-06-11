@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+}
+
+.mainCont{
+    background-color: rgb(60, 177, 245);
+    height: 450px;
+    text-align: center;
+    align-items: center;
+    color: #fff;
+     font-family: "Roboto", sans-serif;
+   
+}
+.mainCont h1{
+    padding:  80px;
+    font-weight: 600;
+    font-size: 40px;
+}
+.mainCont p{
+    font-size: 15px;
+    font-weight: 400;
+    width: 500px;
+    text-align: center;
+   margin-left: 700px;
+   margin-top: -30px;
+  
+
+}
+
+.mainCont input{
+    border: none;
+    margin: 60px;
+    padding: 16px;
+    width: 550px;
+    border-radius: 2px;
+    outline: none;
+}
+
+.mainCont i{
+    /* color:rgb(60, 177, 245);  */
+  
+   
+
+}
