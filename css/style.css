@@ -6,6 +6,12 @@
 
 body{
     height: 100vh;
+    text-decoration: none;
+}
+
+ul li{
+    text-decoration: none;
+    list-style: none;
 }
 
 .mainCont{
@@ -56,4 +62,17 @@ body{
      font-size: 30px;
     padding-top: 50px;
 
+}
+
+.faqBoard ul li{
+    color: gray;
+    font-family: "Roboto", sans-serif;
+    text-align: left;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding: 20px;
+}
+
+.faqBoard ul li i{
+    margin-left: 400px;
 }
